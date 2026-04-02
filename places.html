@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Places to Visit - Turkmenistan Delicacies</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sans': ['Inter', 'ui-sans-serif', 'system-ui']
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-glow': 'pulse-glow 2s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translate3d(0,0,0)' },
+                            '50%': { transform: 'translate3d(0,-10px,0)' }
+                        },
+                        'pulse-glow': {
+                            '0%, 100%': { boxShadow: '0 0 20px rgba(251,191,36,0.3)' },
+                            '50%': { boxShadow: '0 0 40px rgba(251,191,36,0.6)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-gradient-to-br from-gray-900 via-gray-800 to-black text-white font-sans antialiased min-h-screen overflow-x-hidden">
+    
+    <!-- Background Pattern -->
+    <div class="fixed inset-0 opacity-10 pointer-events-none">
+        <div class="absolute inset-0" style="background-image: radial-gradient(circle at 25% 25%, #fbbf24 0%, transparent 50%), radial-gradient(circle at 75% 75%, #fbbf24 0%, transparent 50%)"></div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="relative z-10 pt-16 pb-20 text-center px-4">
+        <div class="max-w-4xl mx-auto">
+            <div class="inline-block animate-float">
+                <div class="w-24 h-24 bg-gradient-to-r from-amber-400 to-orange-500 rounded-3xl shadow-2xl mb-6 mx-auto"></div>
+            </div>
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-black mb-6 bg-gradient-to-r from-amber-400 via-orange-400 to-amber-500 bg-clip-text text-transparent leading-tight">
+                Places to Visit
+                <span class="block text-4xl md:text-5xl lg:text-6xl font-normal text-gray-300">Turkmenistan</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto leading-relaxed opacity-90">
+                From fiery craters to marble cities, discover Turkmenistan's most iconic destinations
+            </p>
+        </div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav class="relative z-10 max-w-4xl mx-auto px-4 mb-20">
+        <div class="bg-gray-900/50 backdrop-blur-xl border border-gray-700/50 p-2 rounded-2xl shadow-2xl">
+            <ul class="grid grid-cols-1 md:grid-cols-3 gap-2">
+                <a href="index.html" 
+                   class="group p-6 bg-gray-800/50 hover:bg-amber-500/20 border border-gray-700/50 hover:border-amber-400/50 rounded-xl font-semibold text-lg shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 flex items-center justify-center">
+                    <span>🍲 Delicacies</span>
+                </a>
+                <a href="geography.html" 
+                   class="group p-6 bg-gray-800/50 hover:bg-amber-500/20 border border-gray-700/50 hover:border-amber-400/50 rounded-xl font-semibold text-lg shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 flex items-center justify-center">
+                    <span>🌍 Geography</span>
+                </a>
+                <a href="places.html" 
+                   class="group relative p-6 bg-gradient-to-br from-amber-500 to-orange-500 text-gray-900 rounded-xl font-semibold text-lg shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-300 transform flex items-center justify-center">
+                    <span class="absolute inset-0 bg-gradient-to-br from-amber-400 to-orange-400 opacity-0 group-hover:opacity-100 rounded-xl transition-opacity duration-300"></span>
+                    <span class="relative z-10">📍 Places</span>
+                </a>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="relative z-10 max-w-7xl mx-auto px-4 mb-24">
+        <div class="grid lg:grid-cols-3 gap-8 lg:gap-12">
+            
+            <!-- DESTINATIONS GRID -->
+            <div class="lg:col-span-2 order-2 lg:order-1">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl md:text-5xl font-black bg-gradient-to-r from-amber-400 to-orange-500 bg-clip-text text-transparent mb-4">
+                        Iconic Destinations
+                    </h2>
+                    <div class="w-24 h-1 bg-gradient-to-r from-amber-400 to-orange-500 mx-auto rounded-full"></div>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Ashgabat -->
+                    <article class="group bg-gradient-to-br from-gray-800/50 to-gray-900/50 backdrop-blur-xl border border-gray-700/50 rounded-3xl hover:border-amber-400/50 hover:shadow-2xl hover:shadow-amber-500/20 transition-all duration-500 hover:-translate-y-2 overflow-hidden">
+                        <div class="overflow-hidden rounded-t-3xl bg-gradient-to-r from-amber-500/20 to-orange-500/20 p-4">
+                            <img 
+                                src="photo/ashgabat.jpeg"
+                                alt="Ashgabat - White marble capital city"
+                                class="w-full h-48 lg:h-56 object-cover rounded-2xl group-hover:scale-110 transition-transform duration-700 shadow-2xl"
+                                loading="lazy"
+                            />
+                        </div>
+                        <div class="p-6 lg:p-8">
+                            <h3 class="text-2xl lg:text-3xl font-black mb-3 bg-gradient-to-r from-amber-400 to-orange-500 bg-clip-text text-transparent group-hover:scale-105 transition-transform duration-300">
+                                🏛️ Ashgabat
+                            </h3>
+                            <p class="text-gray-200 leading-relaxed mb-4">
+                                White marble capital with world's most marble-clad buildings, golden statues, and futuristic architecture.
+                            </p>
+                            <div class="flex items-center gap-2 text-sm text-amber-400 font-semibold">
+                                <span>🏙️ Modern City</span>
+                                <span>•</span>
+                                <span>📸 Good for Instagram photo</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Darvaza Gas Crater -->
+                    <article class="group bg-gradient-to-br from-gray-800/50 to-gray-900/50 backdrop-blur-xl border border-gray-700/50 rounded-3xl hover:border-amber-400/50 hover:shadow-2xl hover:shadow-amber-500/20 transition-all duration-500 hover:-translate-y-2 overflow-hidden">
+                        <div class="overflow-hidden rounded-t-3xl bg-gradient-to-r from-amber-500/20 to-orange-500/20 p-4">
+                            <img 
+                                src="photo/Darvaza.jpg"
+                                alt="Darvaza Gas Crater - Door to Hell"
+                                class="w-full h-48 lg:h-56 object-cover rounded-2xl group-hover:scale-110 transition-transform duration-700 shadow-2xl"
+                                loading="lazy"
+                            />
+                        </div>
+                        <div class="p-6 lg:p-8">
+                            <h3 class="text-2xl lg:text-3xl font-black mb-3 bg-gradient-to-r from-amber-400 to-orange-500 bg-clip-text text-transparent group-hover:scale-105 transition-transform duration-300">
+                                🔥 Darvaza Crater
+                            </h3>
+                            <p class="text-gray-200 leading-relaxed mb-4">
+                                "Door to Hell" - 70m wide eternal flame burning since 1971. Ultimate bucket-list adventure.
+                            </p>
+                            <div class="flex items-center gap-2 text-sm text-amber-400 font-semibold">
+                                <span>🌌 Good for Night camping</span>
+                                <span>•</span>
+                                <span>🚁 Best for adventurous Travelers</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Ancient Merv -->
+                    <article class="group bg-gradient-to-br from-gray-800/50 to-gray-900/50 backdrop-blur-xl border border-gray-700/50 rounded-3xl hover:border-amber-400/50 hover:shadow-2xl hover:shadow-amber-500/20 transition-all duration-500 hover:-translate-y-2 overflow-hidden">
+                        <div class="overflow-hidden rounded-t-3xl bg-gradient-to-r from-amber-500/20 to-orange-500/20 p-4">
+                            <img 
+                                src="photo/merv.jpeg"
+                                alt="Ancient Merv UNESCO ruins"
+                                class="w-full h-48 lg:h-56 object-cover rounded-2xl group-hover:scale-110 transition-transform duration-700 shadow-2xl"
+                                loading="lazy"
+                            />
+                        </div>
+                        <div class="p-6 lg:p-8">
+                            <h3 class="text-2xl lg:text-3xl font-black mb-3 bg-gradient-to-r from-amber-400 to-orange-500 bg-clip-text text-transparent group-hover:scale-105 transition-transform duration-300">
+                                🏺 Ancient Merv
+                            </h3>
+                            <p class="text-gray-200 leading-relaxed mb-4">
+                                UNESCO World Heritage Site. One of Central Asia's oldest cities on the Silk Road.
+                            </p>
+                            <div class="flex items-center gap-2 text-sm text-amber-400 font-semibold">
+                                <span>🌍 UNESCO site</span>
+                                <span>•</span>
+                                <span>📜 History lovers</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Yangykala Canyon -->
+                    <article class="group bg-gradient-to-br from-gray-800/50 to-gray-900/50 backdrop-blur-xl border border-gray-700/50 rounded-3xl hover:border-amber-400/50 hover:shadow-2xl hover:shadow-amber-500/20 transition-all duration-500 hover:-translate-y-2 overflow-hidden">
+                        <div class="overflow-hidden rounded-t-3xl bg-gradient-to-r from-amber-500/20 to-orange-500/20 p-4">
+                            <img 
+                                src="photo/yangykala.jpg"
+                                alt="Yangykala Canyon colorful rock formations"
+                                class="w-full h-48 lg:h-56 object-cover rounded-2xl group-hover:scale-110 transition-transform duration-700 shadow-2xl"
+                                loading="lazy"
+                            />
+                        </div>
+                        <div class="p-6 lg:p-8">
+                            <h3 class="text-2xl lg:text-3xl font-black mb-3 bg-gradient-to-r from-amber-400 to-orange-500 bg-clip-text text-transparent group-hover:scale-105 transition-transform duration-300">
+                                🌈 Yangykala Canyon
+                            </h3>
+                            <p class="text-gray-200 leading-relaxed mb-4">
+                                "Turkmen Grand Canyon" - Vibrant red, yellow, and purple rock formations.
+                            </p>
+                            <div class="flex items-center gap-2 text-sm text-amber-400 font-semibold">
+                                <span>🎨 Color explosion</span>
+                                <span>•</span>
+                                <span>🚙 Off-road adventure</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Caspian Coast -->
+                    <article class="group bg-gradient-to-br from-gray-800/50 to-gray-900/50 backdrop-blur-xl border border-gray-700/50 rounded-3xl hover:border-amber-400/50 hover:shadow-2xl hover:shadow-amber-500/20 transition-all duration-500 hover:-translate-y-2 overflow-hidden">
+                        <div class="overflow-hidden rounded-t-3xl bg-gradient-to-r from-amber-500/20 to-orange-500/20 p-4">
+                            <img 
+                                src="photo/caspian.jpg"
+                                alt="Caspian Sea coast Turkmenistan"
+                                class="w-full h-48 lg:h-56 object-cover rounded-2xl group-hover:scale-110 transition-transform duration-700 shadow-2xl"
+                                loading="lazy"
+                            />
+                        </div>
+                        <div class="p-6 lg:p-8">
+                            <h3 class="text-2xl lg:text-3xl font-black mb-3 bg-gradient-to-r from-amber-400 to-orange-500 bg-clip-text text-transparent group-hover:scale-105 transition-transform duration-300">
+                                🌊 Caspian Coast
+                            </h3>
+                            <p class="text-gray-200 leading-relaxed mb-4">
+                                Avaza resort area with sandy beaches, luxury hotels, and Caspian Sea views.
+                            </p>
+                            <div class="flex items-center gap-2 text-sm text-amber-400 font-semibold">
+                                <span>🏖️ Beach relaxation</span>
+                                <span>•</span>
+                                <span>🛥️ Water sports</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+            <!-- TRAVEL TIPS SIDEBAR -->
+            <aside class="lg:order-2 order-1 lg:sticky lg:top-8">
+                <div class="bg-gradient-to-b from-gray-800/50 to-gray-900/50 backdrop-blur-xl border border-gray-700/50 rounded-3xl p-8 lg:p-10 shadow-2xl space-y-8">
+                    
+                    <!-- Best Time to Visit -->
+                    <div>
+                        <div class="text-center mb-8">
+                            <h2 class="text-3xl lg:text-4xl font-black bg-gradient-to-r from-amber-400 to-orange-500 bg-clip-text text-transparent mb-4">
+                                Travel Tips
+                            </h2>
+                            <div class="w-20 h-1 bg-gradient-to-r from-amber-400 to-orange-500 mx-auto rounded-full"></div>
+                        </div>
+                        <div class="space-y-6">
+                            <div class="group p-6 bg-gray-800/30 border border-gray-700/50 rounded-2xl hover:border-amber-400/50 hover:bg-gray-800/50 transition-all duration-300 hover:shadow-xl">
+                                <h3 class="text-xl font-bold mb-2 flex items-center gap-3 text-amber-300 group-hover:text-amber-400">
+                                    🌡️ Best Season
+                                </h3>
+                                <p class="text-gray-300 leading-relaxed text-sm">
+                                    Spring (Apr-Jun) & Fall (Sep-Oct) - mild weather 15-25°C
+                                </p>
+                            </div>
+                            <div class="group p-6 bg-gray-800/30 border border-gray-700/50 rounded-2xl hover:border-amber-400/50 hover:bg-gray-800/50 transition-all duration-300 hover:shadow-xl">
+                                <h3 class="text-xl font-bold mb-2 flex items-center gap-3 text-amber-300 group-hover:text-amber-400">
+                                    ✈️ Getting There
+                                </h3>
+                                <p class="text-gray-300 leading-relaxed text-sm">
+                                    Fly into Ashgabat International Airport (ASB)
+                                </p>
+                            </div>
+                            <div class="group p-6 bg-gray-800/30 border border-gray-700/50 rounded-2xl hover:border-amber-400/50 hover:bg-gray-800/50 transition-all duration-300 hover:shadow-xl">
+                                <h3 class="text-xl font-bold mb-2 flex items-center gap-3 text-amber-300 group-hover:text-amber-400">
+                                    🚗 Transportation
+                                </h3>
+                                <p class="text-gray-300 leading-relaxed text-sm
